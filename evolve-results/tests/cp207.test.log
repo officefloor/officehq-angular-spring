@@ -1,5 +1,5 @@
 $ bin/build  (attempt 1)
-Picked up JAVA_TOOL_OPTIONS: -Djava.io.tmpdir=/tmp/202610271-as-testing-cp207-qj5z6125
+Picked up JAVA_TOOL_OPTIONS: -Djava.io.tmpdir=/tmp/202610271-as-testing-cp207-x04ugogd
 
 $ npm ci --silent (cwd e2e)
 
@@ -9,10 +9,10 @@ $ npx playwright test --reporter=json,list --workers=3 --output=/home/daniel/ui-
 
 Running 4 tests using 1 worker
 
-  ✓  1 [chromium] › cp207_year-end-rollover.spec.ts:6:7 › year end rollover › year end rollover (42.4s)
-  ✓  2 [chromium] › cp207_year-end-rollover.spec.ts:535:7 › year end rollover › year end rollover scenario 1 (42.7s)
-  ✘  3 [chromium] › cp207_year-end-rollover.spec.ts:1182:7 › year end rollover › year end rollover scenario 2 (36.4s)
-  ✓  4 [chromium] › cp207_year-end-rollover.spec.ts:1921:7 › year end rollover › year end rollover scenario 3 (37.0s)
+  ✓  1 [chromium] › cp207_year-end-rollover.spec.ts:6:7 › year end rollover › year end rollover (14.2s)
+  ✓  2 [chromium] › cp207_year-end-rollover.spec.ts:535:7 › year end rollover › year end rollover scenario 1 (18.2s)
+  ✘  3 [chromium] › cp207_year-end-rollover.spec.ts:1182:7 › year end rollover › year end rollover scenario 2 (19.6s)
+  ✓  4 [chromium] › cp207_year-end-rollover.spec.ts:1921:7 › year end rollover › year end rollover scenario 3 (24.5s)
 
 
   1) [chromium] › cp207_year-end-rollover.spec.ts:1182:7 › year end rollover › year end rollover scenario 2 
@@ -57,4 +57,4 @@ Running 4 tests using 1 worker
 
   1 failed
     [chromium] › cp207_year-end-rollover.spec.ts:1182:7 › year end rollover › year end rollover scenario 2 
-  3 passed (2.8m)
+  3 passed (1.3m)

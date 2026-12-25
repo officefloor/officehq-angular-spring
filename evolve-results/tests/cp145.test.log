@@ -1,5 +1,5 @@
 $ bin/build  (attempt 1)
-Picked up JAVA_TOOL_OPTIONS: -Djava.io.tmpdir=/tmp/202610271-as-testing-cp145-hp6iosuo
+Picked up JAVA_TOOL_OPTIONS: -Djava.io.tmpdir=/tmp/202610271-as-testing-cp145-7gzr7rqw
 
 $ npm ci --silent (cwd e2e)
 
@@ -9,10 +9,10 @@ $ npx playwright test --reporter=json,list --workers=3 --output=/home/daniel/ui-
 
 Running 4 tests using 1 worker
 
-  ✓  1 [chromium] › cp145_bulk-redate.spec.ts:6:7 › bulk redate › bulk redate (17.0s)
-  ✓  2 [chromium] › cp145_bulk-redate.spec.ts:98:7 › bulk redate › bulk redate scenario 1 (16.5s)
-  ✓  3 [chromium] › cp145_bulk-redate.spec.ts:505:7 › bulk redate › bulk redate scenario 2 (25.3s)
-  ✘  4 [chromium] › cp145_bulk-redate.spec.ts:870:7 › bulk redate › bulk redate scenario 3 (31.3s)
+  ✓  1 [chromium] › cp145_bulk-redate.spec.ts:6:7 › bulk redate › bulk redate (6.2s)
+  ✓  2 [chromium] › cp145_bulk-redate.spec.ts:98:7 › bulk redate › bulk redate scenario 1 (8.9s)
+  ✓  3 [chromium] › cp145_bulk-redate.spec.ts:505:7 › bulk redate › bulk redate scenario 2 (17.0s)
+  ✘  4 [chromium] › cp145_bulk-redate.spec.ts:870:7 › bulk redate › bulk redate scenario 3 (22.3s)
 
 
   1) [chromium] › cp145_bulk-redate.spec.ts:870:7 › bulk redate › bulk redate scenario 3 ───────────
@@ -55,8 +55,8 @@ Running 4 tests using 1 worker
 
         at /home/daniel/ui-work/runs/202610271-as/testing/e2e/specs/cp145_bulk-redate.spec.ts:1114:96
 
-  Slow test file: [chromium] › cp145_bulk-redate.spec.ts (1.5m)
+  Slow test file: [chromium] › cp145_bulk-redate.spec.ts (54.4s)
   Consider splitting slow test files to speed up parallel execution
   1 failed
     [chromium] › cp145_bulk-redate.spec.ts:870:7 › bulk redate › bulk redate scenario 3 ────────────
-  3 passed (1.6m)
+  3 passed (55.6s)

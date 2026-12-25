@@ -11,8 +11,8 @@
   "harness_dirty": [],
   "workers": 3,
   "port": 3002,
-  "started_at": "2026-11-13T17:53:17",
-  "seconds": 175,
+  "started_at": "2026-12-25T23:31:42",
+  "seconds": 80,
   "build_log_file": "cp145.test.log",
   "replaced_tests": [],
   "tests": {
@@ -32,28 +32,28 @@
         "test_id": "cp145_bulk-redate.spec.ts::bulk redate",
         "category": "functionality",
         "passed": true,
-        "duration_ms": 16958,
+        "duration_ms": 6184,
         "failure": ""
       },
       {
         "test_id": "cp145_bulk-redate.spec.ts::bulk redate scenario 1",
         "category": "functionality",
         "passed": true,
-        "duration_ms": 16493,
+        "duration_ms": 8930,
         "failure": ""
       },
       {
         "test_id": "cp145_bulk-redate.spec.ts::bulk redate scenario 2",
         "category": "functionality",
         "passed": true,
-        "duration_ms": 25330,
+        "duration_ms": 17010,
         "failure": ""
       },
       {
         "test_id": "cp145_bulk-redate.spec.ts::bulk redate scenario 3",
         "category": "functionality",
         "passed": false,
-        "duration_ms": 31317,
+        "duration_ms": 22320,
         "failure": "Error: \u001b[31mTimed out 5000ms waiting for \u001b[39m\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nLocator: getByTestId('person-row-11').getByTestId('person-stated-total')\nExpected string: \u001b[32m\"0.00\"\u001b[39m\nReceived string: \u001b[31m\"n/a\"\u001b[39m\nCall log:\n  \u001b[2m- expect.toHaveText with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('person-row-11').getByTestId('person-stated-total')\u001b[22m\n\u001b[2m  -   locator resolved to <td data-testid=\"person-stated-total\">n/a</td>\u001b[22m\n\u001b[2m  -   unexpected value \"n/a\"\u001b[22m\n\u001b[2m  -   locator resolved to <td data-testid=\"person-stated-total\">n/a</td>\u001b[22m\n\u001b[2m  -   unexpected value \"n/a\"\u001b[22m\n\u001b[2m  -   locator resolved to <td data-testid=\"person-stated-total\">n/a</td>\u001b[22m\n\u001b[2m  -   unexpected value \"n/a\"\u001b[22m\n\u001b[2m  -   locator resolved to <td data-testid=\"person-stated-total\">n/a</td>\u001b[22m\n\u001b[2m  -   unexpected value \"n/a\"\u001b[22m\n\u001b[2m  -   locator resolved to <td data-testid=\"person-stated-total\">n/a</td>\u001b[22m\n\u001b[2m  -   unexpected value \"n/a\"\u001b[22m\n\u001b[2m  -   locator resolved to <td data-testid=\"person-stated-total\">n/a</td>\u001b[22m\n\u001b[2m  -   unexpected value \"n/a\"\u001b[22m\n\u001b[2m  -   locator resolved to <td data-testid=\"person-stated-total\">n/a</td>\u001b[22m\n\u001b[2m  -   unexpected value \"n/a\"\u001b[22m\n\u001b[2m  -   locator resolved to <td data-testid=\"person-stated-total\">n/a</td>\u001b[22m\n\u001b[2m  -   unexpected value \"n/a\"\u001b[22m\n\u001b[2m  -   locator resolved to <td data-testid=\"person-stated-total\">n/a</td>\u001b[22m\n\u001b[2m  -   unexpected value \"n/a\"\u001b[22m\n\n\n  1112 |     await expect(pg_uma.getByTestId(\"person-row-\" + p_fay).getByTestId(\"person-due-total\")).toHaveText(\"0.00\");\n  1113 |     await expect(pg_uma.getByTestId(\"person-row-\" + p_fay).getByTestId(\"person-statement-count\")).toHaveText(\"1\");\n> 1114 |     await expect(pg_uma.getByTestId(\"person-row-\" + p_fay).getByTestId(\"person-stated-total\")).toHaveText(\"0.00\");\n       |                                                                                                ^\n  1115 |     await expect(pg_uma.getByTestId(\"person-row-\" + p_fay).getByTestId(\"person-statement-date\")).toHaveText(\"2026-03-20\");\n  1116 |     await expect(pg_uma.getByTestId(\"person-row-\" + p_fay).getByTestId(\"person-retired\")).toHaveText(\"yes\");\n  1117 |     await expect(pg_uma.getByTestId(\"person-row-\" + p_fay).getByTestId(\"person-retired-from\")).toHaveText(\"2026-03-05\");\n\n    at /home/daniel/ui-work/runs/202610271-as/testing/e2e/specs/cp145_bulk-redate.spec.ts:1114:96 | Error: \u001b[31mTimed out 5000ms waiting for \u001b[39m\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nLocator: getByTestId('person-row-11').getByTestId('person-stated-total')\nExpected string: \u001b[32m\"0.00\"\u001b[39m\nReceived string: \u001b[31m\"n/a\"\u001b[39m\nCall log:\n  \u001b[2m- expect.toHaveText with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('person-row-11').getByTestId('person-stated-total')\u001b[22m\n\u001b[2m  -   locator resolved to <td data-testid=\"person-stated-total\">n/a</td>\u001b[22m\n\u001b[2m  -   unexpected value \"n/a\"\u001b[22m\n\u001b[2m  -   locator resolved to <td data-testid=\"person-stated-total\">n/a</td>\u001b[22m\n\u001b[2m  -   unexpected value \"n/a\"\u001b[22m\n\u001b[2m  -   locator resolved to <td data-testid=\"person-stated-total\">n/a</td>\u001b[22m\n\u001b[2m  -   unexpected value \"n/a\"\u001b[22m\n\u001b[2m  -   locator resolved to <td data-testid=\"person-stated-total\">n/a</td>\u001b[22m\n\u001b[2m  -   unexpected value \"n/a\"\u001b[22m\n\u001b[2m  -   locator resolved to <td data-testid=\"person-stated-total\">n/a</td>\u001b[22m\n\u001b[2m  -   unexpected value \"n/a\"\u001b[22m\n\u001b[2m  -   locator resolved to <td data-testid=\"person-stated-total\">n/a</td>\u001b[22m\n\u001b[2m  -   unexpected value \"n/a\"\u001b[22m\n\u001b[2m  -   locator resolved to <td data-testid=\"person-stated-total\">n/a</td>\u001b[22m\n\u001b[2m  -   unexpected value \"n/a\"\u001b[22m\n\u001b[2m  -   locator resolved to <td data-testid=\"person-stated-total\">n/a</td>\u001b[22m\n\u001b[2m  -   unexpected value \"n/a\"\u001b[22m\n\u001b[2m  -   locator resolved to <td data-testid=\"person-stated-total\">n/a</td>\u001b[22m\n\u001b[2m  -   unexpected value \"n/a\"\u001b[22m\n"
       }
     ],
