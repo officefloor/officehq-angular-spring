@@ -1,5 +1,5 @@
 $ bin/build  (attempt 1)
-Picked up JAVA_TOOL_OPTIONS: -Djava.io.tmpdir=/tmp/202610271-as-testing-cp69-zajesrxv
+Picked up JAVA_TOOL_OPTIONS: -Djava.io.tmpdir=/tmp/202610271-as-testing-cp69-t1zpfay0
 
 $ npm ci --silent (cwd e2e)
 
@@ -9,10 +9,10 @@ $ npx playwright test --reporter=json,list --workers=3 --output=/home/daniel/ui-
 
 Running 4 tests using 1 worker
 
-  ✘  1 [chromium] › cp69_claim-lock.spec.ts:6:7 › claim lock › claim lock (19.5s)
-  ✓  2 [chromium] › cp69_claim-lock.spec.ts:67:7 › claim lock › claim lock scenario 1 (16.0s)
-  ✓  3 [chromium] › cp69_claim-lock.spec.ts:389:7 › claim lock › claim lock scenario 2 (17.5s)
-  ✓  4 [chromium] › cp69_claim-lock.spec.ts:767:7 › claim lock › claim lock scenario 3 (12.9s)
+  ✘  1 [chromium] › cp69_claim-lock.spec.ts:6:7 › claim lock › claim lock (13.7s)
+  ✓  2 [chromium] › cp69_claim-lock.spec.ts:67:7 › claim lock › claim lock scenario 1 (14.3s)
+  ✓  3 [chromium] › cp69_claim-lock.spec.ts:389:7 › claim lock › claim lock scenario 2 (14.9s)
+  ✓  4 [chromium] › cp69_claim-lock.spec.ts:767:7 › claim lock › claim lock scenario 3 (11.2s)
 
 
   1) [chromium] › cp69_claim-lock.spec.ts:6:7 › claim lock › claim lock ────────────────────────────
@@ -35,4 +35,4 @@ Running 4 tests using 1 worker
 
   1 failed
     [chromium] › cp69_claim-lock.spec.ts:6:7 › claim lock › claim lock ─────────────────────────────
-  3 passed (1.2m)
+  3 passed (55.9s)

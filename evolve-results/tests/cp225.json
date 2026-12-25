@@ -11,8 +11,8 @@
   "harness_dirty": [],
   "workers": 3,
   "port": 3002,
-  "started_at": "2026-11-04T02:47:00",
-  "seconds": 133,
+  "started_at": "2026-12-25T23:04:59",
+  "seconds": 100,
   "build_log_file": "cp225.test.log",
   "replaced_tests": [],
   "tests": {
@@ -32,28 +32,28 @@
         "test_id": "cp225_grade-merge.spec.ts::grade merge",
         "category": "functionality",
         "passed": true,
-        "duration_ms": 13841,
+        "duration_ms": 11529,
         "failure": ""
       },
       {
         "test_id": "cp225_grade-merge.spec.ts::grade merge scenario 1",
         "category": "functionality",
         "passed": false,
-        "duration_ms": 24730,
+        "duration_ms": 19354,
         "failure": "Error: \u001b[31mTimed out 5000ms waiting for \u001b[39m\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nLocator: getByTestId('person-row-4').getByTestId('person-excess')\nExpected string: \u001b[32m\"\u001b[7m0\u001b[27m.00\"\u001b[39m\nReceived string: \u001b[31m\"\u001b[7m48\u001b[27m.00\"\u001b[39m\nCall log:\n  \u001b[2m- expect.toHaveText with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('person-row-4').getByTestId('person-excess')\u001b[22m\n\u001b[2m  -   locator resolved to <td data-testid=\"person-excess\">48.00</td>\u001b[22m\n\u001b[2m  -   unexpected value \"48.00\"\u001b[22m\n\u001b[2m  -   locator resolved to <td data-testid=\"person-excess\">48.00</td>\u001b[22m\n\u001b[2m  -   unexpected value \"48.00\"\u001b[22m\n\u001b[2m  -   locator resolved to <td data-testid=\"person-excess\">48.00</td>\u001b[22m\n\u001b[2m  -   unexpected value \"48.00\"\u001b[22m\n\u001b[2m  -   locator resolved to <td data-testid=\"person-excess\">48.00</td>\u001b[22m\n\u001b[2m  -   unexpected value \"48.00\"\u001b[22m\n\u001b[2m  -   locator resolved to <td data-testid=\"person-excess\">48.00</td>\u001b[22m\n\u001b[2m  -   unexpected value \"48.00\"\u001b[22m\n\u001b[2m  -   locator resolved to <td data-testid=\"person-excess\">48.00</td>\u001b[22m\n\u001b[2m  -   unexpected value \"48.00\"\u001b[22m\n\u001b[2m  -   locator resolved to <td data-testid=\"person-excess\">48.00</td>\u001b[22m\n\u001b[2m  -   unexpected value \"48.00\"\u001b[22m\n\u001b[2m  -   locator resolved to <td data-testid=\"person-excess\">48.00</td>\u001b[22m\n\u001b[2m  -   unexpected value \"48.00\"\u001b[22m\n\u001b[2m  -   locator resolved to <td data-testid=\"person-excess\">48.00</td>\u001b[22m\n\u001b[2m  -   unexpected value \"48.00\"\u001b[22m\n\n\n  442 |     await expect(pg_vic.getByTestId(\"person-row-\" + p_cam).getByTestId(\"person-patrons\")).toHaveText(\"\");\n  443 |     await expect(pg_vic.getByTestId(\"person-row-\" + p_cam).getByTestId(\"person-backing\")).toHaveText(\"0.00\");\n> 444 |     await expect(pg_vic.getByTestId(\"person-row-\" + p_cam).getByTestId(\"person-excess\")).toHaveText(\"0.00\");\n      |                                                                                          ^\n  445 |     await expect(pg_vic.getByTestId(\"person-row-\" + p_cam).getByTestId(\"person-watched\")).toHaveText(\"no\");\n  446 |     await expect(pg_vic.getByTestId(\"person-row-\" + p_cam).getByTestId(\"person-terms\")).toHaveText(\"\");\n  447 |     await expect(pg_vic.getByTestId(\"person-row-\" + p_cam).getByTestId(\"person-active\")).toHaveText(\"no\");\n\n    at /home/daniel/ui-work/runs/202610271-as/testing/e2e/specs/cp225_grade-merge.spec.ts:444:90 | Error: \u001b[31mTimed out 5000ms waiting for \u001b[39m\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nLocator: getByTestId('person-row-4').getByTestId('person-excess')\nExpected string: \u001b[32m\"\u001b[7m0\u001b[27m.00\"\u001b[39m\nReceived string: \u001b[31m\"\u001b[7m48\u001b[27m.00\"\u001b[39m\nCall log:\n  \u001b[2m- expect.toHaveText with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('person-row-4').getByTestId('person-excess')\u001b[22m\n\u001b[2m  -   locator resolved to <td data-testid=\"person-excess\">48.00</td>\u001b[22m\n\u001b[2m  -   unexpected value \"48.00\"\u001b[22m\n\u001b[2m  -   locator resolved to <td data-testid=\"person-excess\">48.00</td>\u001b[22m\n\u001b[2m  -   unexpected value \"48.00\"\u001b[22m\n\u001b[2m  -   locator resolved to <td data-testid=\"person-excess\">48.00</td>\u001b[22m\n\u001b[2m  -   unexpected value \"48.00\"\u001b[22m\n\u001b[2m  -   locator resolved to <td data-testid=\"person-excess\">48.00</td>\u001b[22m\n\u001b[2m  -   unexpected value \"48.00\"\u001b[22m\n\u001b[2m  -   locator resolved to <td data-testid=\"person-excess\">48.00</td>\u001b[22m\n\u001b[2m  -   unexpected value \"48.00\"\u001b[22m\n\u001b[2m  -   locator resolved to <td data-testid=\"person-excess\">48.00</td>\u001b[22m\n\u001b[2m  -   unexpected value \"48.00\"\u001b[22m\n\u001b[2m  -   locator resolved to <td data-testid=\"person-excess\">48.00</td>\u001b[22m\n\u001b[2m  -   unexpected value \"48.00\"\u001b[22m\n\u001b[2m  -   locator resolved to <td data-testid=\"person-excess\">48.00</td>\u001b[22m\n\u001b[2m  -   unexpected value \"48.00\"\u001b[22m\n\u001b[2m  -   locator resolved to <td data-testid=\"person-excess\">48.00</td>\u001b[22m\n\u001b[2m  -   unexpected value \"48.00\"\u001b[22m\n"
       },
       {
         "test_id": "cp225_grade-merge.spec.ts::grade merge scenario 2",
         "category": "functionality",
         "passed": true,
-        "duration_ms": 24426,
+        "duration_ms": 23832,
         "failure": ""
       },
       {
         "test_id": "cp225_grade-merge.spec.ts::grade merge scenario 3",
         "category": "functionality",
         "passed": true,
-        "duration_ms": 20226,
+        "duration_ms": 18710,
         "failure": ""
       }
     ],
