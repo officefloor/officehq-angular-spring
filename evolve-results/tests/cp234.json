@@ -11,8 +11,8 @@
   "harness_dirty": [],
   "workers": 3,
   "port": 3002,
-  "started_at": "2026-11-01T06:30:11",
-  "seconds": 182,
+  "started_at": "2026-12-25T22:41:29",
+  "seconds": 98,
   "build_log_file": "cp234.test.log",
   "replaced_tests": [],
   "tests": {
@@ -23,7 +23,7 @@
     "total_selected": 4,
     "results": {
       "cp234_tree-export.spec.ts::tree export": true,
-      "cp234_tree-export.spec.ts::tree export scenario 1": false,
+      "cp234_tree-export.spec.ts::tree export scenario 1": true,
       "cp234_tree-export.spec.ts::tree export scenario 2": true,
       "cp234_tree-export.spec.ts::tree export scenario 3": true
     },
@@ -32,28 +32,28 @@
         "test_id": "cp234_tree-export.spec.ts::tree export",
         "category": "functionality",
         "passed": true,
-        "duration_ms": 10409,
+        "duration_ms": 5583,
         "failure": ""
       },
       {
         "test_id": "cp234_tree-export.spec.ts::tree export scenario 1",
         "category": "functionality",
-        "passed": false,
-        "duration_ms": 17652,
-        "failure": "Error: \u001b[31mTimed out 8000ms waiting for \u001b[39m\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nLocator: getByTestId('setting-parent-current')\nExpected string: \u001b[32m\"smvwz7b47ch2r-p\"\u001b[39m\nReceived string: \u001b[31m\"\"\u001b[39m\nCall log:\n  \u001b[2m- expect.toHaveText with timeout 8000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('setting-parent-current')\u001b[22m\n\u001b[2m  -   locator resolved to <strong data-testid=\"setting-parent-current\"></strong>\u001b[22m\n\u001b[2m  -   unexpected value \"\"\u001b[22m\n\u001b[2m  -   locator resolved to <strong data-testid=\"setting-parent-current\"></strong>\u001b[22m\n\u001b[2m  -   unexpected value \"\"\u001b[22m\n\u001b[2m  -   locator resolved to <strong data-testid=\"setting-parent-current\"></strong>\u001b[22m\n\u001b[2m  -   unexpected value \"\"\u001b[22m\n\u001b[2m  -   locator resolved to <strong data-testid=\"setting-parent-current\"></strong>\u001b[22m\n\u001b[2m  -   unexpected value \"\"\u001b[22m\n\u001b[2m  -   locator resolved to <strong data-testid=\"setting-parent-current\"></strong>\u001b[22m\n\u001b[2m  -   unexpected value \"\"\u001b[22m\n\u001b[2m  -   locator resolved to <strong data-testid=\"setting-parent-current\"></strong>\u001b[22m\n\u001b[2m  -   unexpected value \"\"\u001b[22m\n\u001b[2m  -   locator resolved to <strong data-testid=\"setting-parent-current\"></strong>\u001b[22m\n\u001b[2m  -   unexpected value \"\"\u001b[22m\n\u001b[2m  -   locator resolved to <strong data-testid=\"setting-parent-current\"></strong>\u001b[22m\n\u001b[2m  -   unexpected value \"\"\u001b[22m\n\u001b[2m  -   locator resolved to <strong data-testid=\"setting-parent-current\"></strong>\u001b[22m\n\u001b[2m  -   unexpected value \"\"\u001b[22m\n\u001b[2m  -   locator resolved to <strong data-testid=\"setting-parent-current\"></strong>\u001b[22m\n\u001b[2m  -   unexpected value \"\"\u001b[22m\n\u001b[2m  -   locator resolved to <strong data-testid=\"setting-parent-current\"></strong>\u001b[22m\n\u001b[2m  -   unexpected value \"\"\u001b[22m\n\u001b[2m  -   locator resolved to <strong data-testid=\"setting-parent-current\"></strong>\u001b[22m\n\u001b[2m  -   unexpected value \"\"\u001b[22m\n\n\n   at ../support/ui.ts:1195\n\n  1193 |   await setField(page, `setting-${key}-from`, undefined);    // undated: from the sheet's today\n  1194 |   await page.getByTestId('settings-save').click();\n> 1195 |   await expect(page.getByTestId(`setting-${key}-current`)).toHaveText(value, { timeout: WAIT });\n       |                                                            ^\n  1196 | }\n  1197 |\n  1198 | /** Save a setting where the screen may refuse it: true when the value in force shows it. */\n\n    at Object.setSetting (/home/daniel/ui-work/runs/202610271-as/testing/e2e/support/ui.ts:1195:60)\n    at /home/daniel/ui-work/runs/202610271-as/testing/e2e/specs/cp234_tree-export.spec.ts:66:5 | Error: \u001b[31mTimed out 8000ms waiting for \u001b[39m\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nLocator: getByTestId('setting-parent-current')\nExpected string: \u001b[32m\"smvwz7b47ch2r-p\"\u001b[39m\nReceived string: \u001b[31m\"\"\u001b[39m\nCall log:\n  \u001b[2m- expect.toHaveText with timeout 8000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('setting-parent-current')\u001b[22m\n\u001b[2m  -   locator resolved to <strong data-testid=\"setting-parent-current\"></strong>\u001b[22m\n\u001b[2m  -   unexpected value \"\"\u001b[22m\n\u001b[2m  -   locator resolved to <strong data-testid=\"setting-parent-current\"></strong>\u001b[22m\n\u001b[2m  -   unexpected value \"\"\u001b[22m\n\u001b[2m  -   locator resolved to <strong data-testid=\"setting-parent-current\"></strong>\u001b[22m\n\u001b[2m  -   unexpected value \"\"\u001b[22m\n\u001b[2m  -   locator resolved to <strong data-testid=\"setting-parent-current\"></strong>\u001b[22m\n\u001b[2m  -   unexpected value \"\"\u001b[22m\n\u001b[2m  -   locator resolved to <strong data-testid=\"setting-parent-current\"></strong>\u001b[22m\n\u001b[2m  -   unexpected value \"\"\u001b[22m\n\u001b[2m  -   locator resolved to <strong data-testid=\"setting-parent-current\"></strong>\u001b[22m\n\u001b[2m  -   unexpected value \"\"\u001b[22m\n\u001b[2m  -   locator resolved to <strong data-testid=\"setting-parent-current\"></strong>\u001b[22m\n\u001b[2m  -   unexpected value \"\"\u001b[22m\n\u001b[2m  -   locator resolved to <strong data-testid=\"setting-parent-current\"></strong>\u001b[22m\n\u001b[2m  -   unexpected value \"\"\u001b[22m\n\u001b[2m  -   locator resolved to <strong data-testid=\"setting-parent-current\"></strong>\u001b[22m\n\u001b[2m  -   unexpected value \"\"\u001b[22m\n\u001b[2m  -   locator resolved to <strong data-testid=\"setting-parent-current\"></strong>\u001b[22m\n\u001b[2m  -   unexpected value \"\"\u001b[22m\n\u001b[2m  -   locator resolved to <strong data-testid=\"setting-parent-current\"></strong>\u001b[22m\n\u001b[2m  -   unexpected value \"\"\u001b[22m\n\u001b[2m  -   locator resolved to <strong data-testid=\"setting-parent-current\"></strong>\u001b[22m\n\u001b[2m  -   unexpected value \"\"\u001b[22m\n"
+        "passed": true,
+        "duration_ms": 20313,
+        "failure": ""
       },
       {
         "test_id": "cp234_tree-export.spec.ts::tree export scenario 2",
         "category": "functionality",
         "passed": true,
-        "duration_ms": 42025,
+        "duration_ms": 25743,
         "failure": ""
       },
       {
         "test_id": "cp234_tree-export.spec.ts::tree export scenario 3",
         "category": "functionality",
         "passed": true,
-        "duration_ms": 23570,
+        "duration_ms": 19942,
         "failure": ""
       }
     ],
