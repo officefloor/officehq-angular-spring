@@ -1,5 +1,5 @@
 $ bin/build  (attempt 1)
-Picked up JAVA_TOOL_OPTIONS: -Djava.io.tmpdir=/tmp/202610271-as-testing-cp138-5atcxc5u
+Picked up JAVA_TOOL_OPTIONS: -Djava.io.tmpdir=/tmp/202610271-as-testing-cp138-vxtypahe
 
 $ npm ci --silent (cwd e2e)
 
@@ -9,10 +9,10 @@ $ npx playwright test --reporter=json,list --workers=3 --output=/home/daniel/ui-
 
 Running 4 tests using 1 worker
 
-  ✓  1 [chromium] › cp138_inline-grade.spec.ts:6:7 › inline grade › inline grade (10.8s)
-  ✘  2 [chromium] › cp138_inline-grade.spec.ts:81:7 › inline grade › inline grade scenario 1 (20.8s)
-  ✓  3 [chromium] › cp138_inline-grade.spec.ts:433:7 › inline grade › inline grade scenario 2 (29.1s)
-  ✓  4 [chromium] › cp138_inline-grade.spec.ts:923:7 › inline grade › inline grade scenario 3 (20.5s)
+  ✓  1 [chromium] › cp138_inline-grade.spec.ts:6:7 › inline grade › inline grade (8.7s)
+  ✘  2 [chromium] › cp138_inline-grade.spec.ts:81:7 › inline grade › inline grade scenario 1 (18.9s)
+  ✓  3 [chromium] › cp138_inline-grade.spec.ts:433:7 › inline grade › inline grade scenario 2 (17.8s)
+  ✓  4 [chromium] › cp138_inline-grade.spec.ts:923:7 › inline grade › inline grade scenario 3 (13.4s)
 
 
   1) [chromium] › cp138_inline-grade.spec.ts:81:7 › inline grade › inline grade scenario 1 ─────────
@@ -57,4 +57,4 @@ Running 4 tests using 1 worker
 
   1 failed
     [chromium] › cp138_inline-grade.spec.ts:81:7 › inline grade › inline grade scenario 1 ──────────
-  3 passed (1.4m)
+  3 passed (1.0m)
