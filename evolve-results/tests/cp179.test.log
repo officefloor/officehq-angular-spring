@@ -1,5 +1,5 @@
 $ bin/build  (attempt 1)
-Picked up JAVA_TOOL_OPTIONS: -Djava.io.tmpdir=/tmp/202610271-as-testing-cp179-jfhr_y1n
+Picked up JAVA_TOOL_OPTIONS: -Djava.io.tmpdir=/tmp/202610271-as-testing-cp179-h9ke2p8s
 
 $ npm ci --silent (cwd e2e)
 
@@ -9,10 +9,10 @@ $ npx playwright test --reporter=json,list --workers=3 --output=/home/daniel/ui-
 
 Running 4 tests using 1 worker
 
-  ✓  1 [chromium] › cp179_flags.spec.ts:6:7 › flags › flags (15.5s)
-  ✘  2 [chromium] › cp179_flags.spec.ts:72:7 › flags › flags scenario 1 (39.0s)
-  ✓  3 [chromium] › cp179_flags.spec.ts:527:7 › flags › flags scenario 2 (16.5s)
-  ✘  4 [chromium] › cp179_flags.spec.ts:927:7 › flags › flags scenario 3 (20.0s)
+  ✓  1 [chromium] › cp179_flags.spec.ts:6:7 › flags › flags (10.6s)
+  ✘  2 [chromium] › cp179_flags.spec.ts:72:7 › flags › flags scenario 1 (35.7s)
+  ✓  3 [chromium] › cp179_flags.spec.ts:527:7 › flags › flags scenario 2 (16.3s)
+  ✘  4 [chromium] › cp179_flags.spec.ts:927:7 › flags › flags scenario 3 (16.7s)
 
 
   1) [chromium] › cp179_flags.spec.ts:72:7 › flags › flags scenario 1 ──────────────────────────────
@@ -98,4 +98,4 @@ Running 4 tests using 1 worker
   2 failed
     [chromium] › cp179_flags.spec.ts:72:7 › flags › flags scenario 1 ───────────────────────────────
     [chromium] › cp179_flags.spec.ts:927:7 › flags › flags scenario 3 ──────────────────────────────
-  2 passed (1.6m)
+  2 passed (1.4m)

@@ -1,5 +1,5 @@
 $ bin/build  (attempt 1)
-Picked up JAVA_TOOL_OPTIONS: -Djava.io.tmpdir=/tmp/202610271-as-testing-cp228-mhjbc56u
+Picked up JAVA_TOOL_OPTIONS: -Djava.io.tmpdir=/tmp/202610271-as-testing-cp228-nu7s1_6k
 
 $ npm ci --silent (cwd e2e)
 
@@ -9,10 +9,10 @@ $ npx playwright test --reporter=json,list --workers=3 --output=/home/daniel/ui-
 
 Running 4 tests using 1 worker
 
-  ✓  1 [chromium] › cp228_rollover-soft-closes.spec.ts:6:7 › rollover soft closes › rollover soft closes (22.0s)
-  ✘  2 [chromium] › cp228_rollover-soft-closes.spec.ts:421:7 › rollover soft closes › rollover soft closes scenario 1 (19.0s)
-  ✓  3 [chromium] › cp228_rollover-soft-closes.spec.ts:1192:7 › rollover soft closes › rollover soft closes scenario 2 (27.1s)
-  ✘  4 [chromium] › cp228_rollover-soft-closes.spec.ts:1762:7 › rollover soft closes › rollover soft closes scenario 3 (37.1s)
+  ✓  1 [chromium] › cp228_rollover-soft-closes.spec.ts:6:7 › rollover soft closes › rollover soft closes (8.1s)
+  ✘  2 [chromium] › cp228_rollover-soft-closes.spec.ts:421:7 › rollover soft closes › rollover soft closes scenario 1 (7.1s)
+  ✓  3 [chromium] › cp228_rollover-soft-closes.spec.ts:1192:7 › rollover soft closes › rollover soft closes scenario 2 (15.4s)
+  ✘  4 [chromium] › cp228_rollover-soft-closes.spec.ts:1762:7 › rollover soft closes › rollover soft closes scenario 3 (26.5s)
 
 
   1) [chromium] › cp228_rollover-soft-closes.spec.ts:421:7 › rollover soft closes › rollover soft closes scenario 1 
@@ -80,4 +80,4 @@ Running 4 tests using 1 worker
   2 failed
     [chromium] › cp228_rollover-soft-closes.spec.ts:421:7 › rollover soft closes › rollover soft closes scenario 1 
     [chromium] › cp228_rollover-soft-closes.spec.ts:1762:7 › rollover soft closes › rollover soft closes scenario 3 
-  2 passed (1.9m)
+  2 passed (59.1s)
