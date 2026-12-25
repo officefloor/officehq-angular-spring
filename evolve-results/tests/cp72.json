@@ -11,8 +11,8 @@
   "harness_dirty": [],
   "workers": 3,
   "port": 3002,
-  "started_at": "2026-11-11T12:09:56",
-  "seconds": 140,
+  "started_at": "2026-12-25T23:21:55",
+  "seconds": 91,
   "build_log_file": "cp72.test.log",
   "replaced_tests": [
     "cp21_retire.spec.ts::retire",
@@ -48,38 +48,38 @@
     "total_selected": 4,
     "results": {
       "cp72_retired-leave-totals.spec.ts::retired leave totals": true,
-      "cp72_retired-leave-totals.spec.ts::retired leave totals scenario 1": true,
+      "cp72_retired-leave-totals.spec.ts::retired leave totals scenario 1": false,
       "cp72_retired-leave-totals.spec.ts::retired leave totals scenario 2": true,
-      "cp72_retired-leave-totals.spec.ts::retired leave totals scenario 3": false
+      "cp72_retired-leave-totals.spec.ts::retired leave totals scenario 3": true
     },
     "detail": [
       {
         "test_id": "cp72_retired-leave-totals.spec.ts::retired leave totals",
         "category": "functionality",
         "passed": true,
-        "duration_ms": 8509,
+        "duration_ms": 5413,
         "failure": ""
       },
       {
         "test_id": "cp72_retired-leave-totals.spec.ts::retired leave totals scenario 1",
         "category": "functionality",
-        "passed": true,
-        "duration_ms": 15936,
-        "failure": ""
+        "passed": false,
+        "duration_ms": 18275,
+        "failure": "Error: edit claim: neither a result nor an error appeared within 8000ms\n\n   at ../support/ui.ts:136\n\n  134 |   if (await done()) return true;\n  135 |   if (await error.isVisible().catch(() => false)) return false;\n> 136 |   throw new Error(`${what}: neither a result nor an error appeared within ${WAIT}ms`);\n      |         ^\n  137 | }\n  138 |\n  139 | async function sleep(ms: number): Promise<void> {\n\n    at until (/home/daniel/ui-work/runs/202610271-as/testing/e2e/support/ui.ts:136:9)\n    at Object.editClaim (/home/daniel/ui-work/runs/202610271-as/testing/e2e/support/ui.ts:803:14)\n    at /home/daniel/ui-work/runs/202610271-as/testing/e2e/specs/cp72_retired-leave-totals.spec.ts:204:12 | Error: edit claim: neither a result nor an error appeared within 8000ms"
       },
       {
         "test_id": "cp72_retired-leave-totals.spec.ts::retired leave totals scenario 2",
         "category": "functionality",
         "passed": true,
-        "duration_ms": 37081,
+        "duration_ms": 29755,
         "failure": ""
       },
       {
         "test_id": "cp72_retired-leave-totals.spec.ts::retired leave totals scenario 3",
         "category": "functionality",
-        "passed": false,
-        "duration_ms": 24969,
-        "failure": "Error: edit claim: neither a result nor an error appeared within 8000ms\n\n   at ../support/ui.ts:136\n\n  134 |   if (await done()) return true;\n  135 |   if (await error.isVisible().catch(() => false)) return false;\n> 136 |   throw new Error(`${what}: neither a result nor an error appeared within ${WAIT}ms`);\n      |         ^\n  137 | }\n  138 |\n  139 | async function sleep(ms: number): Promise<void> {\n\n    at until (/home/daniel/ui-work/runs/202610271-as/testing/e2e/support/ui.ts:136:9)\n    at Object.editClaim (/home/daniel/ui-work/runs/202610271-as/testing/e2e/support/ui.ts:803:14)\n    at /home/daniel/ui-work/runs/202610271-as/testing/e2e/specs/cp72_retired-leave-totals.spec.ts:715:12 | Error: edit claim: neither a result nor an error appeared within 8000ms"
+        "passed": true,
+        "duration_ms": 12546,
+        "failure": ""
       }
     ],
     "error": "",

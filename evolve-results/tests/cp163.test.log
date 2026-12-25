@@ -1,5 +1,5 @@
 $ bin/build  (attempt 1)
-Picked up JAVA_TOOL_OPTIONS: -Djava.io.tmpdir=/tmp/202610271-as-testing-cp163-ulr_csjv
+Picked up JAVA_TOOL_OPTIONS: -Djava.io.tmpdir=/tmp/202610271-as-testing-cp163-fkejthr0
 
 $ npm ci --silent (cwd e2e)
 
@@ -9,13 +9,105 @@ $ npx playwright test --reporter=json,list --workers=3 --output=/home/daniel/ui-
 
 Running 4 tests using 1 worker
 
-  ✓  1 [chromium] › cp163_statement-lines.spec.ts:6:7 › statement lines › statement lines (8.6s)
-  ✓  2 [chromium] › cp163_statement-lines.spec.ts:67:7 › statement lines › statement lines scenario 1 (32.6s)
-  ✘  3 [chromium] › cp163_statement-lines.spec.ts:632:7 › statement lines › statement lines scenario 2 (38.6s)
-  ✓  4 [chromium] › cp163_statement-lines.spec.ts:1312:7 › statement lines › statement lines scenario 3 (20.5s)
+  ✓  1 [chromium] › cp163_statement-lines.spec.ts:6:7 › statement lines › statement lines (4.3s)
+  ✘  2 [chromium] › cp163_statement-lines.spec.ts:67:7 › statement lines › statement lines scenario 1 (39.7s)
+  ✘  3 [chromium] › cp163_statement-lines.spec.ts:632:7 › statement lines › statement lines scenario 2 (22.6s)
+  ✓  4 [chromium] › cp163_statement-lines.spec.ts:1312:7 › statement lines › statement lines scenario 3 (15.4s)
 
 
-  1) [chromium] › cp163_statement-lines.spec.ts:632:7 › statement lines › statement lines scenario 2 
+  1) [chromium] › cp163_statement-lines.spec.ts:67:7 › statement lines › statement lines scenario 1 
+
+    Error: [31mTimed out 30000ms waiting for [39m[2mexpect([22m[31mlocator[39m[2m).[22mtoHaveText[2m([22m[32mexpected[39m[2m)[22m
+
+    Locator: getByTestId('sheet-current-id')
+    Expected string: [32m"smy357jq6nmsg[7m-reload[27m"[39m
+    Received string: [31m"smy357jq6nmsg"[39m
+    Call log:
+      [2m- expect.toHaveText with timeout 30000ms[22m
+    [2m  - waiting for getByTestId('sheet-current-id')[22m
+    [2m  -   locator resolved to <strong data-testid="sheet-current-id">smy357jq6nmsg</strong>[22m
+    [2m  -   unexpected value "smy357jq6nmsg"[22m
+    [2m  -   locator resolved to <strong data-testid="sheet-current-id">smy357jq6nmsg</strong>[22m
+    [2m  -   unexpected value "smy357jq6nmsg"[22m
+    [2m  -   locator resolved to <strong data-testid="sheet-current-id">smy357jq6nmsg</strong>[22m
+    [2m  -   unexpected value "smy357jq6nmsg"[22m
+    [2m  -   locator resolved to <strong data-testid="sheet-current-id">smy357jq6nmsg</strong>[22m
+    [2m  -   unexpected value "smy357jq6nmsg"[22m
+    [2m  -   locator resolved to <strong data-testid="sheet-current-id">smy357jq6nmsg</strong>[22m
+    [2m  -   unexpected value "smy357jq6nmsg"[22m
+    [2m  -   locator resolved to <strong data-testid="sheet-current-id">smy357jq6nmsg</strong>[22m
+    [2m  -   unexpected value "smy357jq6nmsg"[22m
+    [2m  -   locator resolved to <strong data-testid="sheet-current-id">smy357jq6nmsg</strong>[22m
+    [2m  -   unexpected value "smy357jq6nmsg"[22m
+    [2m  -   locator resolved to <strong data-testid="sheet-current-id">smy357jq6nmsg</strong>[22m
+    [2m  -   unexpected value "smy357jq6nmsg"[22m
+    [2m  -   locator resolved to <strong data-testid="sheet-current-id">smy357jq6nmsg</strong>[22m
+    [2m  -   unexpected value "smy357jq6nmsg"[22m
+    [2m  -   locator resolved to <strong data-testid="sheet-current-id">smy357jq6nmsg</strong>[22m
+    [2m  -   unexpected value "smy357jq6nmsg"[22m
+    [2m  -   locator resolved to <strong data-testid="sheet-current-id">smy357jq6nmsg</strong>[22m
+    [2m  -   unexpected value "smy357jq6nmsg"[22m
+    [2m  -   locator resolved to <strong data-testid="sheet-current-id">smy357jq6nmsg</strong>[22m
+    [2m  -   unexpected value "smy357jq6nmsg"[22m
+    [2m  -   locator resolved to <strong data-testid="sheet-current-id">smy357jq6nmsg</strong>[22m
+    [2m  -   unexpected value "smy357jq6nmsg"[22m
+    [2m  -   locator resolved to <strong data-testid="sheet-current-id">smy357jq6nmsg</strong>[22m
+    [2m  -   unexpected value "smy357jq6nmsg"[22m
+    [2m  -   locator resolved to <strong data-testid="sheet-current-id">smy357jq6nmsg</strong>[22m
+    [2m  -   unexpected value "smy357jq6nmsg"[22m
+    [2m  -   locator resolved to <strong data-testid="sheet-current-id">smy357jq6nmsg</strong>[22m
+    [2m  -   unexpected value "smy357jq6nmsg"[22m
+    [2m  -   locator resolved to <strong data-testid="sheet-current-id">smy357jq6nmsg</strong>[22m
+    [2m  -   unexpected value "smy357jq6nmsg"[22m
+    [2m  -   locator resolved to <strong data-testid="sheet-current-id">smy357jq6nmsg</strong>[22m
+    [2m  -   unexpected value "smy357jq6nmsg"[22m
+    [2m  -   locator resolved to <strong data-testid="sheet-current-id">smy357jq6nmsg</strong>[22m
+    [2m  -   unexpected value "smy357jq6nmsg"[22m
+    [2m  -   locator resolved to <strong data-testid="sheet-current-id">smy357jq6nmsg</strong>[22m
+    [2m  -   unexpected value "smy357jq6nmsg"[22m
+    [2m  -   locator resolved to <strong data-testid="sheet-current-id">smy357jq6nmsg</strong>[22m
+    [2m  -   unexpected value "smy357jq6nmsg"[22m
+    [2m  -   locator resolved to <strong data-testid="sheet-current-id">smy357jq6nmsg</strong>[22m
+    [2m  -   unexpected value "smy357jq6nmsg"[22m
+    [2m  -   locator resolved to <strong data-testid="sheet-current-id">smy357jq6nmsg</strong>[22m
+    [2m  -   unexpected value "smy357jq6nmsg"[22m
+    [2m  -   locator resolved to <strong data-testid="sheet-current-id">smy357jq6nmsg</strong>[22m
+    [2m  -   unexpected value "smy357jq6nmsg"[22m
+    [2m  -   locator resolved to <strong data-testid="sheet-current-id">smy357jq6nmsg</strong>[22m
+    [2m  -   unexpected value "smy357jq6nmsg"[22m
+    [2m  -   locator resolved to <strong data-testid="sheet-current-id">smy357jq6nmsg</strong>[22m
+    [2m  -   unexpected value "smy357jq6nmsg"[22m
+    [2m  -   locator resolved to <strong data-testid="sheet-current-id">smy357jq6nmsg</strong>[22m
+    [2m  -   unexpected value "smy357jq6nmsg"[22m
+    [2m  -   locator resolved to <strong data-testid="sheet-current-id">smy357jq6nmsg</strong>[22m
+    [2m  -   unexpected value "smy357jq6nmsg"[22m
+    [2m  -   locator resolved to <strong data-testid="sheet-current-id">smy357jq6nmsg</strong>[22m
+    [2m  -   unexpected value "smy357jq6nmsg"[22m
+    [2m  -   locator resolved to <strong data-testid="sheet-current-id">smy357jq6nmsg</strong>[22m
+    [2m  -   unexpected value "smy357jq6nmsg"[22m
+    [2m  -   locator resolved to <strong data-testid="sheet-current-id">smy357jq6nmsg</strong>[22m
+    [2m  -   unexpected value "smy357jq6nmsg"[22m
+    [2m  -   locator resolved to <strong data-testid="sheet-current-id">smy357jq6nmsg</strong>[22m
+    [2m  -   unexpected value "smy357jq6nmsg"[22m
+    [2m  -   locator resolved to <strong data-testid="sheet-current-id">smy357jq6nmsg</strong>[22m
+    [2m  -   unexpected value "smy357jq6nmsg"[22m
+
+
+       at ../support/ui.ts:215
+
+      213 |   await page.getByTestId('sheet-id-input').fill(sheet);
+      214 |   await page.getByTestId('sheet-load').click();
+    > 215 |   await expect(page.getByTestId('sheet-current-id')).toHaveText(sheet, { timeout: LOAD_WAIT });
+          |                                                      ^
+      216 | }
+      217 |
+      218 | /** Re-load the active sheet so the screen shows what the store holds now. Loading the same id
+
+        at loadSheet (/home/daniel/ui-work/runs/202610271-as/testing/e2e/support/ui.ts:215:54)
+        at Object.refresh (/home/daniel/ui-work/runs/202610271-as/testing/e2e/support/ui.ts:234:3)
+        at /home/daniel/ui-work/runs/202610271-as/testing/e2e/specs/cp163_statement-lines.spec.ts:190:5
+
+  2) [chromium] › cp163_statement-lines.spec.ts:632:7 › statement lines › statement lines scenario 2 
 
     Error: [31mTimed out 5000ms waiting for [39m[2mexpect([22m[31mlocator[39m[2m).[22mtoHaveText[2m([22m[32mexpected[39m[2m)[22m
 
@@ -55,6 +147,7 @@ Running 4 tests using 1 worker
 
         at /home/daniel/ui-work/runs/202610271-as/testing/e2e/specs/cp163_statement-lines.spec.ts:800:89
 
-  1 failed
+  2 failed
+    [chromium] › cp163_statement-lines.spec.ts:67:7 › statement lines › statement lines scenario 1 ─
     [chromium] › cp163_statement-lines.spec.ts:632:7 › statement lines › statement lines scenario 2 
-  3 passed (1.8m)
+  2 passed (1.4m)

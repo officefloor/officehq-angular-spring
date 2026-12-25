@@ -6,7 +6,7 @@
   "last_checkpoint": 250,
   "headline": {
     "checkpoint_tests": 225,
-    "checkpoint_pass": 215,
+    "checkpoint_pass": 219,
     "full_tests": 25,
     "full_strict_pass": 10,
     "own_pass_at_full": 25,
@@ -14,7 +14,7 @@
     "true_regressions": 16,
     "gate_invalid": 0,
     "app_broken": 0,
-    "test_hours": 43.94
+    "test_hours": 43.72
   },
   "rows": [
     {
@@ -939,7 +939,7 @@
       "checkpoint": 28,
       "kind": "checkpoint",
       "commit_sha": "d963bc21d679bbf0c27268c01583e22a56c20e19",
-      "seconds": 93,
+      "seconds": 59,
       "build_ok": true,
       "gate_invalid": false,
       "app_broken": false,
@@ -2335,7 +2335,7 @@
       "checkpoint": 69,
       "kind": "checkpoint",
       "commit_sha": "1a88e1b66f2aec590167ac36f7a1f28f1fc91f72",
-      "seconds": 128,
+      "seconds": 78,
       "build_ok": true,
       "gate_invalid": false,
       "app_broken": false,
@@ -2442,7 +2442,7 @@
       "checkpoint": 72,
       "kind": "checkpoint",
       "commit_sha": "514d62379584bd519faa83255c119781b194cff3",
-      "seconds": 140,
+      "seconds": 91,
       "build_ok": true,
       "gate_invalid": false,
       "app_broken": false,
@@ -2471,7 +2471,7 @@
       "infrastructure": "",
       "tests_failed": 1,
       "failing_tests": [
-        "cp72_retired-leave-totals.spec.ts::retired leave totals scenario 3"
+        "cp72_retired-leave-totals.spec.ts::retired leave totals scenario 1"
       ]
     },
     {
@@ -2614,20 +2614,20 @@
       "checkpoint": 77,
       "kind": "checkpoint",
       "commit_sha": "d04f66b4a14ae389f1a49f6211bb201e2fef4809",
-      "seconds": 174,
+      "seconds": 61,
       "build_ok": true,
       "gate_invalid": false,
       "app_broken": false,
       "gated": "checkpoint",
       "total_selected": 4,
       "strict_pass": "",
-      "iso_pass": false,
+      "iso_pass": true,
       "core_pass": false,
       "core_p": 0,
       "core_t": 0,
       "error_p": 0,
       "error_t": 0,
-      "func_p": 3,
+      "func_p": 4,
       "func_t": 4,
       "regr_p": "",
       "regr_t": "",
@@ -2641,10 +2641,8 @@
       "behaviour_loss": "",
       "seed_path": "",
       "infrastructure": "",
-      "tests_failed": 1,
-      "failing_tests": [
-        "cp77_note-required.spec.ts::note required"
-      ]
+      "tests_failed": 0,
+      "failing_tests": []
     },
     {
       "checkpoint": 78,
@@ -2752,20 +2750,20 @@
       "checkpoint": 81,
       "kind": "checkpoint",
       "commit_sha": "6b6fb69d41ea8017092e48b0fe2c438096f5d409",
-      "seconds": 152,
+      "seconds": 61,
       "build_ok": true,
       "gate_invalid": false,
       "app_broken": false,
       "gated": "checkpoint",
       "total_selected": 4,
       "strict_pass": "",
-      "iso_pass": false,
+      "iso_pass": true,
       "core_pass": false,
       "core_p": 0,
       "core_t": 0,
       "error_p": 0,
       "error_t": 0,
-      "func_p": 3,
+      "func_p": 4,
       "func_t": 4,
       "regr_p": "",
       "regr_t": "",
@@ -2779,10 +2777,8 @@
       "behaviour_loss": "",
       "seed_path": "",
       "infrastructure": "",
-      "tests_failed": 1,
-      "failing_tests": [
-        "cp81_remind.spec.ts::remind scenario 1"
-      ]
+      "tests_failed": 0,
+      "failing_tests": []
     },
     {
       "checkpoint": 82,
@@ -5579,7 +5575,7 @@
       "checkpoint": 163,
       "kind": "checkpoint",
       "commit_sha": "7ba75b8b1a43b9b43a617752e89fe4953f024839",
-      "seconds": 176,
+      "seconds": 108,
       "build_ok": true,
       "gate_invalid": false,
       "app_broken": false,
@@ -5592,7 +5588,7 @@
       "core_t": 0,
       "error_p": 0,
       "error_t": 0,
-      "func_p": 3,
+      "func_p": 2,
       "func_t": 4,
       "regr_p": "",
       "regr_t": "",
@@ -5606,8 +5602,9 @@
       "behaviour_loss": "",
       "seed_path": "",
       "infrastructure": "",
-      "tests_failed": 1,
+      "tests_failed": 2,
       "failing_tests": [
+        "cp163_statement-lines.spec.ts::statement lines scenario 1",
         "cp163_statement-lines.spec.ts::statement lines scenario 2"
       ]
     },
@@ -5649,20 +5646,20 @@
       "checkpoint": 165,
       "kind": "checkpoint",
       "commit_sha": "b8837cc043c87944b966196d3c42305ad4de91ea",
-      "seconds": 215,
+      "seconds": 82,
       "build_ok": true,
       "gate_invalid": false,
       "app_broken": false,
       "gated": "checkpoint",
       "total_selected": 4,
       "strict_pass": "",
-      "iso_pass": false,
+      "iso_pass": true,
       "core_pass": false,
       "core_p": 0,
       "core_t": 0,
       "error_p": 0,
       "error_t": 0,
-      "func_p": 3,
+      "func_p": 4,
       "func_t": 4,
       "regr_p": "",
       "regr_t": "",
@@ -5676,10 +5673,8 @@
       "behaviour_loss": "",
       "seed_path": "",
       "infrastructure": "",
-      "tests_failed": 1,
-      "failing_tests": [
-        "cp165_escalate.spec.ts::escalate scenario 1"
-      ]
+      "tests_failed": 0,
+      "failing_tests": []
     },
     {
       "checkpoint": 166,
@@ -5893,7 +5888,7 @@
       "checkpoint": 172,
       "kind": "checkpoint",
       "commit_sha": "837b95d63aacd4236546ec22c1e5eaa61480ca2f",
-      "seconds": 216,
+      "seconds": 92,
       "build_ok": true,
       "gate_invalid": false,
       "app_broken": false,
@@ -6307,20 +6302,20 @@
       "checkpoint": 184,
       "kind": "checkpoint",
       "commit_sha": "f79b3a20a15bf29a2236701e05632103502996af",
-      "seconds": 207,
+      "seconds": 88,
       "build_ok": true,
       "gate_invalid": false,
       "app_broken": false,
       "gated": "checkpoint",
       "total_selected": 4,
       "strict_pass": "",
-      "iso_pass": false,
+      "iso_pass": true,
       "core_pass": false,
       "core_p": 0,
       "core_t": 0,
       "error_p": 0,
       "error_t": 0,
-      "func_p": 3,
+      "func_p": 4,
       "func_t": 4,
       "regr_p": "",
       "regr_t": "",
@@ -6334,10 +6329,8 @@
       "behaviour_loss": "",
       "seed_path": "",
       "infrastructure": "",
-      "tests_failed": 1,
-      "failing_tests": [
-        "cp184_hold-leaves-claimed.spec.ts::hold leaves claimed scenario 2"
-      ]
+      "tests_failed": 0,
+      "failing_tests": []
     },
     {
       "checkpoint": 185,
