@@ -1,5 +1,5 @@
 $ bin/build  (attempt 1)
-Picked up JAVA_TOOL_OPTIONS: -Djava.io.tmpdir=/tmp/202610271-as-testing-cp168-xd0y4ike
+Picked up JAVA_TOOL_OPTIONS: -Djava.io.tmpdir=/tmp/202610271-as-testing-cp168-5m0m0o0y
 
 $ npm ci --silent (cwd e2e)
 
@@ -9,10 +9,10 @@ $ npx playwright test --reporter=json,list --workers=3 --output=/home/daniel/ui-
 
 Running 4 tests using 1 worker
 
-  ✓  1 [chromium] › cp168_crews-are-pools.spec.ts:6:7 › crews are pools › crews are pools (14.4s)
-  ✓  2 [chromium] › cp168_crews-are-pools.spec.ts:99:7 › crews are pools › crews are pools scenario 1 (19.6s)
-  ✓  3 [chromium] › cp168_crews-are-pools.spec.ts:621:7 › crews are pools › crews are pools scenario 2 (58.5s)
-  ✘  4 [chromium] › cp168_crews-are-pools.spec.ts:1320:7 › crews are pools › crews are pools scenario 3 (1.2m)
+  ✓  1 [chromium] › cp168_crews-are-pools.spec.ts:6:7 › crews are pools › crews are pools (9.0s)
+  ✓  2 [chromium] › cp168_crews-are-pools.spec.ts:99:7 › crews are pools › crews are pools scenario 1 (15.5s)
+  ✓  3 [chromium] › cp168_crews-are-pools.spec.ts:621:7 › crews are pools › crews are pools scenario 2 (47.2s)
+  ✘  4 [chromium] › cp168_crews-are-pools.spec.ts:1320:7 › crews are pools › crews are pools scenario 3 (1.1m)
 
 
   1) [chromium] › cp168_crews-are-pools.spec.ts:1320:7 › crews are pools › crews are pools scenario 3 
@@ -55,8 +55,8 @@ Running 4 tests using 1 worker
 
         at /home/daniel/ui-work/runs/202610271-as/testing/e2e/specs/cp168_crews-are-pools.spec.ts:1454:56
 
-  Slow test file: [chromium] › cp168_crews-are-pools.spec.ts (2.7m)
+  Slow test file: [chromium] › cp168_crews-are-pools.spec.ts (2.3m)
   Consider splitting slow test files to speed up parallel execution
   1 failed
     [chromium] › cp168_crews-are-pools.spec.ts:1320:7 › crews are pools › crews are pools scenario 3 
-  3 passed (2.8m)
+  3 passed (2.3m)

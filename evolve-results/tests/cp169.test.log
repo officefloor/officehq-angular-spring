@@ -1,5 +1,5 @@
 $ bin/build  (attempt 1)
-Picked up JAVA_TOOL_OPTIONS: -Djava.io.tmpdir=/tmp/202610271-as-testing-cp169-7ghzv6ui
+Picked up JAVA_TOOL_OPTIONS: -Djava.io.tmpdir=/tmp/202610271-as-testing-cp169-v7zx3z6i
 
 $ npm ci --silent (cwd e2e)
 
@@ -9,10 +9,10 @@ $ npx playwright test --reporter=json,list --workers=3 --output=/home/daniel/ui-
 
 Running 4 tests using 1 worker
 
-  ✓  1 [chromium] › cp169_person-terms-dated.spec.ts:6:7 › person terms dated › person terms dated (12.5s)
-  ✓  2 [chromium] › cp169_person-terms-dated.spec.ts:99:7 › person terms dated › person terms dated scenario 1 (40.3s)
-  ✘  3 [chromium] › cp169_person-terms-dated.spec.ts:522:7 › person terms dated › person terms dated scenario 2 (54.8s)
-  ✘  4 [chromium] › cp169_person-terms-dated.spec.ts:903:7 › person terms dated › person terms dated scenario 3 (1.2m)
+  ✓  1 [chromium] › cp169_person-terms-dated.spec.ts:6:7 › person terms dated › person terms dated (7.5s)
+  ✓  2 [chromium] › cp169_person-terms-dated.spec.ts:99:7 › person terms dated › person terms dated scenario 1 (29.3s)
+  ✘  3 [chromium] › cp169_person-terms-dated.spec.ts:522:7 › person terms dated › person terms dated scenario 2 (51.0s)
+  ✘  4 [chromium] › cp169_person-terms-dated.spec.ts:903:7 › person terms dated › person terms dated scenario 3 (26.3s)
 
 
   1) [chromium] › cp169_person-terms-dated.spec.ts:522:7 › person terms dated › person terms dated scenario 2 
@@ -98,4 +98,4 @@ Running 4 tests using 1 worker
   2 failed
     [chromium] › cp169_person-terms-dated.spec.ts:522:7 › person terms dated › person terms dated scenario 2 
     [chromium] › cp169_person-terms-dated.spec.ts:903:7 › person terms dated › person terms dated scenario 3 
-  2 passed (3.1m)
+  2 passed (1.9m)
