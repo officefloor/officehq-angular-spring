@@ -11,8 +11,8 @@
   "harness_dirty": [],
   "workers": 3,
   "port": 3002,
-  "started_at": "2026-11-15T00:54:47",
-  "seconds": 109,
+  "started_at": "2026-12-26T00:48:54",
+  "seconds": 59,
   "build_log_file": "cp28.test.log",
   "replaced_tests": [
     "cp07_rates-and-due.spec.ts::rates and due",
@@ -54,28 +54,28 @@
         "test_id": "cp28_grade-dated.spec.ts::grade dated",
         "category": "functionality",
         "passed": true,
-        "duration_ms": 4964,
+        "duration_ms": 2997,
         "failure": ""
       },
       {
         "test_id": "cp28_grade-dated.spec.ts::grade dated scenario 1",
         "category": "functionality",
         "passed": true,
-        "duration_ms": 11052,
+        "duration_ms": 8631,
         "failure": ""
       },
       {
         "test_id": "cp28_grade-dated.spec.ts::grade dated scenario 2",
         "category": "functionality",
         "passed": true,
-        "duration_ms": 14410,
+        "duration_ms": 11837,
         "failure": ""
       },
       {
         "test_id": "cp28_grade-dated.spec.ts::grade dated scenario 3",
         "category": "functionality",
         "passed": false,
-        "duration_ms": 19318,
+        "duration_ms": 14894,
         "failure": "Error: \u001b[31mTimed out 8000ms waiting for \u001b[39m\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nLocator: getByTestId('setting-late-pct-current')\nExpected string: \u001b[32m\"\u001b[7m5\u001b[27m.00\"\u001b[39m\nReceived string: \u001b[31m\"\u001b[7m0\u001b[27m.00\"\u001b[39m\nCall log:\n  \u001b[2m- expect.toHaveText with timeout 8000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('setting-late-pct-current')\u001b[22m\n\u001b[2m  -   locator resolved to <strong data-testid=\"setting-late-pct-current\">0.00</strong>\u001b[22m\n\u001b[2m  -   unexpected value \"0.00\"\u001b[22m\n\u001b[2m  -   locator resolved to <strong data-testid=\"setting-late-pct-current\">0.00</strong>\u001b[22m\n\u001b[2m  -   unexpected value \"0.00\"\u001b[22m\n\u001b[2m  -   locator resolved to <strong data-testid=\"setting-late-pct-current\">0.00</strong>\u001b[22m\n\u001b[2m  -   unexpected value \"0.00\"\u001b[22m\n\u001b[2m  -   locator resolved to <strong data-testid=\"setting-late-pct-current\">0.00</strong>\u001b[22m\n\u001b[2m  -   unexpected value \"0.00\"\u001b[22m\n\u001b[2m  -   locator resolved to <strong data-testid=\"setting-late-pct-current\">0.00</strong>\u001b[22m\n\u001b[2m  -   unexpected value \"0.00\"\u001b[22m\n\u001b[2m  -   locator resolved to <strong data-testid=\"setting-late-pct-current\">0.00</strong>\u001b[22m\n\u001b[2m  -   unexpected value \"0.00\"\u001b[22m\n\u001b[2m  -   locator resolved to <strong data-testid=\"setting-late-pct-current\">0.00</strong>\u001b[22m\n\u001b[2m  -   unexpected value \"0.00\"\u001b[22m\n\u001b[2m  -   locator resolved to <strong data-testid=\"setting-late-pct-current\">0.00</strong>\u001b[22m\n\u001b[2m  -   unexpected value \"0.00\"\u001b[22m\n\u001b[2m  -   locator resolved to <strong data-testid=\"setting-late-pct-current\">0.00</strong>\u001b[22m\n\u001b[2m  -   unexpected value \"0.00\"\u001b[22m\n\u001b[2m  -   locator resolved to <strong data-testid=\"setting-late-pct-current\">0.00</strong>\u001b[22m\n\u001b[2m  -   unexpected value \"0.00\"\u001b[22m\n\u001b[2m  -   locator resolved to <strong data-testid=\"setting-late-pct-current\">0.00</strong>\u001b[22m\n\u001b[2m  -   unexpected value \"0.00\"\u001b[22m\n\u001b[2m  -   locator resolved to <strong data-testid=\"setting-late-pct-current\">0.00</strong>\u001b[22m\n\u001b[2m  -   unexpected value \"0.00\"\u001b[22m\n\n\n   at ../support/ui.ts:1195\n\n  1193 |   await setField(page, `setting-${key}-from`, undefined);    // undated: from the sheet's today\n  1194 |   await page.getByTestId('settings-save').click();\n> 1195 |   await expect(page.getByTestId(`setting-${key}-current`)).toHaveText(value, { timeout: WAIT });\n       |                                                            ^\n  1196 | }\n  1197 |\n  1198 | /** Save a setting where the screen may refuse it: true when the value in force shows it. */\n\n    at Object.setSetting (/home/daniel/ui-work/runs/202610271-as/testing/e2e/support/ui.ts:1195:60)\n    at /home/daniel/ui-work/runs/202610271-as/testing/e2e/specs/cp28_grade-dated.spec.ts:498:5 | Error: \u001b[31mTimed out 8000ms waiting for \u001b[39m\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nLocator: getByTestId('setting-late-pct-current')\nExpected string: \u001b[32m\"\u001b[7m5\u001b[27m.00\"\u001b[39m\nReceived string: \u001b[31m\"\u001b[7m0\u001b[27m.00\"\u001b[39m\nCall log:\n  \u001b[2m- expect.toHaveText with timeout 8000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('setting-late-pct-current')\u001b[22m\n\u001b[2m  -   locator resolved to <strong data-testid=\"setting-late-pct-current\">0.00</strong>\u001b[22m\n\u001b[2m  -   unexpected value \"0.00\"\u001b[22m\n\u001b[2m  -   locator resolved to <strong data-testid=\"setting-late-pct-current\">0.00</strong>\u001b[22m\n\u001b[2m  -   unexpected value \"0.00\"\u001b[22m\n\u001b[2m  -   locator resolved to <strong data-testid=\"setting-late-pct-current\">0.00</strong>\u001b[22m\n\u001b[2m  -   unexpected value \"0.00\"\u001b[22m\n\u001b[2m  -   locator resolved to <strong data-testid=\"setting-late-pct-current\">0.00</strong>\u001b[22m\n\u001b[2m  -   unexpected value \"0.00\"\u001b[22m\n\u001b[2m  -   locator resolved to <strong data-testid=\"setting-late-pct-current\">0.00</strong>\u001b[22m\n\u001b[2m  -   unexpected value \"0.00\"\u001b[22m\n\u001b[2m  -   locator resolved to <strong data-testid=\"setting-late-pct-current\">0.00</strong>\u001b[22m\n\u001b[2m  -   unexpected value \"0.00\"\u001b[22m\n\u001b[2m  -   locator resolved to <strong data-testid=\"setting-late-pct-current\">0.00</strong>\u001b[22m\n\u001b[2m  -   unexpected value \"0.00\"\u001b[22m\n\u001b[2m  -   locator resolved to <strong data-testid=\"setting-late-pct-current\">0.00</strong>\u001b[22m\n\u001b[2m  -   unexpected value \"0.00\"\u001b[22m\n\u001b[2m  -   locator resolved to <strong data-testid=\"setting-late-pct-current\">0.00</strong>\u001b[22m\n\u001b[2m  -   unexpected value \"0.00\"\u001b[22m\n\u001b[2m  -   locator resolved to <strong data-testid=\"setting-late-pct-current\">0.00</strong>\u001b[22m\n\u001b[2m  -   unexpected value \"0.00\"\u001b[22m\n\u001b[2m  -   locator resolved to <strong data-testid=\"setting-late-pct-current\">0.00</strong>\u001b[22m\n\u001b[2m  -   unexpected value \"0.00\"\u001b[22m\n\u001b[2m  -   locator resolved to <strong data-testid=\"setting-late-pct-current\">0.00</strong>\u001b[22m\n\u001b[2m  -   unexpected value \"0.00\"\u001b[22m\n"
       }
     ],
