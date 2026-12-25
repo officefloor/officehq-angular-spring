@@ -14,7 +14,7 @@
     "true_regressions": 8,
     "gate_invalid": 0,
     "app_broken": 0,
-    "test_hours": 34.35
+    "test_hours": 34.28
   },
   "rows": [
     {
@@ -2643,7 +2643,7 @@
       "checkpoint": 78,
       "kind": "checkpoint",
       "commit_sha": "49b3e10c1283340e67dbd160a61c00fdfe4d932a",
-      "seconds": 147,
+      "seconds": 97,
       "build_ok": true,
       "gate_invalid": false,
       "app_broken": false,
@@ -2672,7 +2672,7 @@
       "infrastructure": "",
       "tests_failed": 1,
       "failing_tests": [
-        "cp78_age-buckets.spec.ts::age buckets scenario 2"
+        "cp78_age-buckets.spec.ts::age buckets scenario 3"
       ]
     },
     {
@@ -4704,7 +4704,7 @@
       "checkpoint": 138,
       "kind": "checkpoint",
       "commit_sha": "4f0b8d34f60e573645bd181a128393b36fa2fd49",
-      "seconds": 148,
+      "seconds": 83,
       "build_ok": true,
       "gate_invalid": false,
       "app_broken": false,
@@ -5568,7 +5568,7 @@
       "checkpoint": 163,
       "kind": "checkpoint",
       "commit_sha": "a4a122f68e66124493012a369635879c0f3fd381",
-      "seconds": 131,
+      "seconds": 85,
       "build_ok": true,
       "gate_invalid": false,
       "app_broken": false,
@@ -5881,7 +5881,7 @@
       "checkpoint": 172,
       "kind": "checkpoint",
       "commit_sha": "36bc329770b6b5bc2f5851d3b544c731ab628f39",
-      "seconds": 157,
+      "seconds": 95,
       "build_ok": true,
       "gate_invalid": false,
       "app_broken": false,
@@ -7540,7 +7540,7 @@
       "checkpoint": 219,
       "kind": "checkpoint",
       "commit_sha": "ee2016bcb3e73493e440ba6a7ebf9139fea149a4",
-      "seconds": 132,
+      "seconds": 116,
       "build_ok": true,
       "gate_invalid": false,
       "app_broken": false,
